@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AmyuVibe | Kitenge Fashion, Bags & Baby Clothes</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Amaranth:wght@700&display=swap"
+        rel="stylesheet" />
+
+    <style>
+        :root {
+            --primary: #0F4C81;
+            --secondary: #E63946;
+            --accent: #F4A261;
+            --light: #F1FAEE;
+            --dark: #2B2D42;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--light);
+            color: var(--dark);
+        }
+
+        .navbar {
+            background-color: var(--dark);
+        }
+
+        /* HERO SLIDESHOW */
+        .hero {
+            height: 90vh;
+            min-height: 500px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-slideshow {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: 1;
+        }
+
+        .hero-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            opacity: 0;
+            transition: opacity 2s ease-in-out;
+        }
+
+        .hero-slide.active {
+            opacity: 1;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.48);
+            z-index: 1;
+        }
+
+        .section-title {
+            font-family: 'Amaranth', cursive;
+            color: var(--secondary);
+        }
+
+        .card {
+            transition: transform 0.3s;
+            border: none;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .btn-vibe {
+            background-color: var(--secondary);
+            color: white;
+            border-radius: 30px;
+            padding: 12px 30px;
+        }
+
+        .btn-vibe:hover {
+            background-color: var(--accent);
+            color: white;
+        }
+
+        footer {
+            background-color: var(--dark);
+            color: #fff;
+        }
+
+        .floating-whatsapp {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <img src="/AmyuVibe.jpeg" alt="AmyuVibe Logo" height="60">
+                <span class="ms-2 fs-4">AmyuVibe</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#women">Women</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#bags">Bags</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#baby">Baby</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#instagram">Instagram</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SLIDESHOW -->
+    <section id="home" class="hero">
+        <div class="hero-slideshow">
+            <div class="hero-slide active"
+                style="background-image: url('https://images.unsplash.com/photo-1582738413630-e8e96c9bf0c6?ixlib=rb-4.0.3&auto=format&fit=crop&q=80');">
+            </div>
+            <div class="hero-slide"
+                style="background-image: url('https://images.unsplash.com/photo-1604176354204-9268737828e4?ixlib=rb-4.0.3&auto=format&fit=crop&q=80');">
+            </div>
+            <div class="hero-slide"
+                style="background-image: url('https://images.unsplash.com/photo-1622473592170-01d13d873b8b?ixlib=rb-4.0.3&auto=format&fit=crop&q=80');">
+            </div>
+            <div class="hero-slide"
+                style="background-image: url('https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?ixlib=rb-4.0.3&auto=format&fit=crop&q=80');">
+            </div>
+            <div class="hero-slide"
+                style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&q=80');">
+            </div>
+            <div class="hero-slide"
+                style="background-image: url('https://images.unsplash.com/photo-1563453392210-5a8a967a9e04?ixlib=rb-4.0.3&auto=format&fit=crop&q=80');">
+            </div>
+        </div>
+
+        <div class="container text-center position-relative" style="z-index: 2;">
+            <h1 class="display-3 fw-bold text-white">AmyuVibe</h1>
+            <p class="lead mb-4 text-white">Vibrant Kitenge Fashion • Handbags • Baby Clothes</p>
+            <a href="#women" class="btn btn-vibe btn-lg">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Women's Collection -->
+    <section id="women" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 display-4">Women's Collection</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100"><img
+                            src="https://images.unsplash.com/photo-1604176354204-9268737828e4?ixlib=rb-4.0.3&auto=format&fit=crop&q=80"
+                            class="card-img-top" alt="Kitenge Dress">
+                        <div class="card-body text-center">
+                            <h5>Kitenge Maxi Dress</h5>
+                            <p class="text-muted">KSh 4,500</p><a href="https://wa.me/254778994703"
+                                class="btn btn-vibe">Order via WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100"><img
+                            src="https://images.unsplash.com/photo-1622473592170-01d13d873b8b?ixlib=rb-4.0.3&auto=format&fit=crop&q=80"
+                            class="card-img-top" alt="Kitenge Top">
+                        <div class="card-body text-center">
+                            <h5>Off-Shoulder Top</h5>
+                            <p class="text-muted">KSh 2,800</p><a href="https://wa.me/254778994703"
+                                class="btn btn-vibe">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100"><img
+                            src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?ixlib=rb-4.0.3&auto=format&fit=crop&q=80"
+                            class="card-img-top" alt="Kitenge Jumpsuit">
+                        <div class="card-body text-center">
+                            <h5>Kitenge Jumpsuit</h5>
+                            <p class="text-muted">KSh 5,200</p><a href="https://wa.me/254778994703"
+                                class="btn btn-vibe">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bags Collection -->
+    <section id="bags" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 display-4">Handbags & Totes</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100"><img
+                            src="https://images.unsplash.com/photo-1584911867747-2f8d4248c6b6?ixlib=rb-4.0.3&auto=format&fit=crop&q=80"
+                            class="card-img-top" alt="Tote">
+                        <div class="card-body text-center">
+                            <h5>Ankara Tote Bag</h5>
+                            <p class="text-muted">KSh 2,200</p><a href="https://wa.me/254778994703"
+                                class="btn btn-vibe">Order</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100"><img
+                            src="https://images.unsplash.com/photo-1553065511-2cf9e6da2d23?ixlib=rb-4.0.3&auto=format&fit=crop&q=80"
+                            class="card-img-top" alt="Clutch">
+                        <div class="card-body text-center">
+                            <h5>Kitenge Clutch</h5>
+                            <p class="text-muted">KSh 1,800</p><a href="https://wa.me/254778994703"
+                                class="btn btn-vibe">Order</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100"><img
+                            src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?ixlib=rb-4.0.3&auto=format&fit=crop&q=80"
+                            class="card-img-top" alt="Backpack">
+                        <div class="card-body text-center">
+                            <h5>Kitenge Backpack</h5>
+                            <p class="text-muted">KSh 3,500</p><a href="https://wa.me/254778994703"
+                                class="btn btn-vibe">Order</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Baby Collection -->
+    <section id="baby" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 display-4">Baby & Kids</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100"><img
+                            src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&q=80"
+                            class="card-img-top" alt="Romper">
+                        <div class="card-body text-center">
+                            <h5>Kitenge Romper</h5>
+                            <p class="text-muted">KSh 1,800</p><a href="https://wa.me/254778994703"
+                                class="btn btn-vibe">Order</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100"><img
+                            src="https://images.unsplash.com/photo-1563453392210-5a8a967a9e04?ixlib=rb-4.0.3&auto=format&fit=crop&q=80"
+                            class="card-img-top" alt="Baby Dress">
+                        <div class="card-body text-center">
+                            <h5>Baby Girl Dress</h5>
+                            <p class="text-muted">KSh 2,200</p><a href="https://wa.me/254778994703"
+                                class="btn btn-vibe">Order</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100"><img
+                            src="https://images.unsplash.com/photo-1622291225406-9e9715832f16?ixlib=rb-4.0.3&auto=format&fit=crop&q=80"
+                            class="card-img-top" alt="Baby Set">
+                        <div class="card-body text-center">
+                            <h5>Boy's Set</h5>
+                            <p class="text-muted">KSh 2,500</p><a href="https://wa.me/254778994703"
+                                class="btn btn-vibe">Order</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Feed -->
+    <section class="py-5 bg-light" id="instagram">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 display-4">Follow Us on Instagram</h2>
+            <div class="text-center mb-4">
+                <a href="https://www.instagram.com/amyuVibe/" target="_blank" class="text-decoration-none fs-4">
+                    <i class="fab fa-instagram fa-2x me-2" style="color:#E4405F;"></i>
+                    <strong>@amyuVibe</strong>
+                </a>
+            </div>
+            <div class="ratio ratio-16x9">
+                <script src="https://cdn.lightwidget.com/widgets/lightwidget.js"></script>
+                <iframe src="//lightwidget.com/widgets/c6a1ab493f1f579b9a8a603ff882cf6b.html" scrolling="no"
+                    allowtransparency="true" class="lightwidget-widget"
+                    style="width:100%;border:0;overflow:hidden;"></iframe>
+            </div>
+
+            <!-- LightWidget WIDGET -->
+            <!-- <script src="https://cdn.lightwidget.com/widgets/lightwidget.js"></script><iframe
+                src="//lightwidget.com/widgets/f2e9cdf3739651788b05fb46967ca01e.html" scrolling="no"
+                allowtransparency="true" class="lightwidget-widget"
+                style="width:100%;border:0;overflow:hidden;"></iframe> -->
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-5 bg-dark text-white">
+        <div class="container text-center">
+            <h2 class="section-title mb-4">Get in Touch</h2>
+            <p class="lead">Ready to vibe with us? Order directly on WhatsApp!</p>
+            <a href="https://wa.me/254778994703" class="btn btn-vibe btn-lg">
+                WhatsApp: 0778 994 703
+            </a>
+            <p class="mt-4">We deliver countrywide • Custom orders welcome</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4">
+        <div class="container text-center">
+            <img src="/AmyuVibe.jpeg" alt="AmyuVibe" height="50">
+            <p class="mt-3">© 2025 AmyuVibe • All rights reserved</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/254778994703" class="floating-whatsapp">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" width="60">
+    </a>
+
+    <!-- Hero Slideshow Script -->
+    <script>
+        const slides = document.querySelectorAll('.hero-slide');
+        let currentSlide = 0;
+        function nextSlide() {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (currentSlide + 1) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }
+        setInterval(nextSlide, 30000); // 30 seconds
+    </script>
+
+    <!-- Bootstrap & FontAwesome -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+</body>
+
+</html>
